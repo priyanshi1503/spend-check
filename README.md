@@ -21,3 +21,4 @@ AI-assisted expense claim checker. An LLM reads the bill, Python rules suggest A
 - Decision history is lost on refresh
 - Tested only on synthetic, cleanly printed bills, not real photos
 - Built with AI assistance
+![SpendCheck demo](demo.png)
